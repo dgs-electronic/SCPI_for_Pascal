@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="socketclient.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="28"/>
+        <CursorPos X="5" Y="47"/>
+        <UsageCount Value="43"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="scpiviaethernet.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="SCPIviaEthernet"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="43"/>
+        <CursorPos X="65" Y="113"/>
+        <UsageCount Value="43"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="tsiglentspd3303x.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="TSiglentSPD3303X"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="5" Y="2"/>
+        <UsageCount Value="43"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\fpc\3.2.2\source\rtl\unix\errors.pp"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="7"/>
+        <CursorPos X="17" Y="20"/>
+        <UsageCount Value="7"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\fpc\3.2.2\source\packages\rtl-extra\src\inc\socketsh.inc"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="79"/>
+        <CursorPos X="69" Y="157"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="siglentspd3303x.pas"/>
+        <UnitName Value="SiglentSPD3303X"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="148"/>
+        <CursorPos X="23" Y="171"/>
+        <UsageCount Value="22"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="29">
+      <Position>
+        <Filename Value="scpiviaethernet.pas"/>
+        <Caret Line="104" TopLine="89"/>
+      </Position>
+      <Position>
+        <Filename Value="scpiviaethernet.pas"/>
+        <Caret Line="106" TopLine="89"/>
+      </Position>
+      <Position>
+        <Filename Value="scpiviaethernet.pas"/>
+        <Caret Line="103" TopLine="89"/>
+      </Position>
+      <Position>
+        <Filename Value="scpiviaethernet.pas"/>
+        <Caret Line="107" TopLine="89"/>
+      </Position>
+      <Position>
+        <Filename Value="scpiviaethernet.pas"/>
+        <Caret Line="125" TopLine="111"/>
+      </Position>
+      <Position>
+        <Filename Value="scpiviaethernet.pas"/>
+        <Caret Line="110" TopLine="96"/>
+      </Position>
+      <Position>
+        <Filename Value="scpiviaethernet.pas"/>
+        <Caret Line="112" TopLine="96"/>
+      </Position>
+      <Position>
+        <Filename Value="scpiviaethernet.pas"/>
+        <Caret Line="113" Column="5" TopLine="96"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="12" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="13" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="15" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="16" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="17" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="18" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="19" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="20" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="21" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="22" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="27" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="29" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="30" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="31" TopLine="8"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="32" TopLine="9"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="33" TopLine="10"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="34" TopLine="11"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="35" TopLine="12"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="36" TopLine="13"/>
+      </Position>
+      <Position>
+        <Filename Value="socketclient.lpr"/>
+        <Caret Line="11"/>
+      </Position>
+      <Position>
+        <Filename Value="scpiviaethernet.pas"/>
+        <Caret Line="113" Column="3" TopLine="96"/>
+      </Position>
+      <Position>
+        <Filename Value="siglentspd3303x.pas"/>
+        <Caret Line="164" Column="32" TopLine="140"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>
